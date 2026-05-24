@@ -1,0 +1,280 @@
+export default function NeuropsychologyBlog() {
+  const posts = [
+    {
+      title: "Working Memory vs. Long-Term Memory vs. Prospective Memory",
+      excerpt:
+        "Understanding how the brain stores, retrieves, and uses information can help us design systems that reduce mental overload and improve everyday performance.",
+    },
+    {
+      title: "Designing Better Reminders for Real Humans",
+      excerpt:
+        "Why reminder systems fail — and how human factors principles can make calendars, alerts, and task systems more effective.",
+    },
+    {
+      title: "Reading and Fatigue: Making Information Brain-Friendly",
+      excerpt:
+        "How readability, spacing, contrast, and cognitive load influence comprehension and mental fatigue.",
+    },
+  ];
+
+  const resources = [
+    {
+      name: "American Psychological Association (APA)",
+      link: "https://www.apa.org",
+    },
+    {
+      name: "National Institute of Mental Health (NIMH)",
+      link: "https://www.nimh.nih.gov",
+    },
+    {
+      name: "American Academy of Clinical Neuropsychology",
+      link: "https://theaacn.org",
+    },
+  ];
+
+  const crisis = [
+    {
+      title: "988 Suicide & Crisis Lifeline",
+      description: "Call or text 988 for immediate emotional support.",
+    },
+    {
+      title: "Crisis Text Line",
+      description: "Text HOME to 741741 to connect with a crisis counselor.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+      {/* Hero */}
+      <section className="bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-700 text-white px-6 py-20">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p className="uppercase tracking-[0.3em] text-sm text-indigo-200 mb-4">
+              Human Factors + Neuropsychology
+            </p>
+            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+              Brain-Friendly Design for Real People
+            </h1>
+            <p className="text-lg text-slate-200 leading-relaxed mb-8">
+              A blog exploring neuropsychology, cognition, memory, fatigue,
+              and the role human factors play in how people learn, work, and
+              process information.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <button className="bg-white text-slate-900 px-6 py-3 rounded-2xl font-semibold shadow-lg hover:scale-105 transition">
+                Read Articles
+              </button>
+              <button className="border border-white px-6 py-3 rounded-2xl hover:bg-white/10 transition">
+                Explore Resources
+              </button>
+            </div>
+          </div>
+
+          <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 shadow-2xl">
+            <h2 className="text-2xl font-semibold mb-4">
+              Why Human Factors Matter
+            </h2>
+            <p className="text-slate-200 leading-relaxed mb-4">
+              Human factors focuses on designing environments, systems, and
+              information in ways that align with how people actually think,
+              remember, and behave.
+            </p>
+            <p className="text-slate-200 leading-relaxed mb-4">
+              In neuropsychology, understanding cognition can improve learning,
+              accessibility, mental workload, communication, and patient care.
+            </p>
+            <ul className="space-y-3 mt-6 text-slate-100">
+              <li>✓ Readability and accessibility</li>
+              <li>✓ Cognitive load reduction</li>
+              <li>✓ Memory-friendly information design</li>
+              <li>✓ Fatigue-aware communication</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="px-6 py-16">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 className="text-4xl font-bold mb-6">About This Blog</h2>
+            <p className="text-lg leading-relaxed text-slate-700 mb-4">
+              This project explores how neuropsychology and human factors
+              intersect in everyday life. Topics include memory, cognition,
+              fatigue, information processing, and accessibility.
+            </p>
+            <p className="text-lg leading-relaxed text-slate-700">
+              The website itself is designed using human factors principles:
+              high contrast, clear typography, simple navigation, readable
+              layouts, and accessible structure.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4">
+            <div className="bg-white rounded-3xl p-6 shadow-md border border-slate-200">
+              <h3 className="text-3xl font-bold mb-2">ADA</h3>
+              <p className="text-slate-600">
+                Accessible layout, readable fonts, and strong color contrast.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-3xl p-6 shadow-md border border-slate-200">
+              <h3 className="text-3xl font-bold mb-2">HF</h3>
+              <p className="text-slate-600">
+                Human factors concepts applied throughout the site.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-3xl p-6 shadow-md border border-slate-200 col-span-2">
+              <h3 className="text-2xl font-bold mb-2">Neuropsychology</h3>
+              <p className="text-slate-600 leading-relaxed">
+                Examining how the brain influences memory, behavior, learning,
+                and decision-making in real-world environments.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Blog Posts */}
+      <section className="bg-slate-100 px-6 py-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
+            <div>
+              <p className="uppercase tracking-widest text-sm text-indigo-700 font-semibold">
+                Featured Topics
+              </p>
+              <h2 className="text-4xl font-bold mt-2">Planned Blog Posts</h2>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {posts.map((post, index) => (
+              <article
+                key={index}
+                className="bg-white rounded-3xl p-6 shadow-md border border-slate-200 hover:-translate-y-1 transition"
+              >
+                <div className="w-12 h-12 rounded-2xl bg-indigo-100 flex items-center justify-center mb-5 text-indigo-700 font-bold">
+                  {index + 1}
+                </div>
+                <h3 className="text-2xl font-semibold mb-4 leading-snug">
+                  {post.title}
+                </h3>
+                <p className="text-slate-600 leading-relaxed mb-6">
+                  {post.excerpt}
+                </p>
+                <button className="text-indigo-700 font-semibold hover:underline">
+                  Read More →
+                </button>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Human Factors Principles */}
+      <section className="px-6 py-16">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">
+              Human Factors Principles Used
+            </h2>
+            <p className="text-slate-600 text-lg max-w-3xl mx-auto">
+              This website intentionally incorporates usability and accessibility
+              principles to support readability, comprehension, and reduced
+              cognitive strain.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              "High contrast colors for readability",
+              "Large typography and spacing",
+              "Simple navigation and layout",
+              "Minimal cognitive overload",
+              "Accessible structure and headings",
+              "Readable line length and whitespace",
+            ].map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm"
+              >
+                <p className="text-lg font-medium">{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Resources */}
+      <section className="bg-indigo-950 text-white px-6 py-16">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 className="text-4xl font-bold mb-6">Resources</h2>
+            <p className="text-indigo-100 leading-relaxed mb-6">
+              Reputable organizations and educational resources related to
+              psychology, cognition, and neuropsychology.
+            </p>
+
+            <div className="space-y-4">
+              {resources.map((resource, index) => (
+                <a
+                  key={index}
+                  href={resource.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="block bg-white/10 border border-white/10 rounded-2xl p-5 hover:bg-white/20 transition"
+                >
+                  <h3 className="font-semibold text-lg">{resource.name}</h3>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h2 className="text-4xl font-bold mb-6">Crisis Support</h2>
+            <p className="text-indigo-100 leading-relaxed mb-6">
+              Discussions about psychology and mental health can sometimes bring
+              up difficult emotions. If you or someone you know needs support,
+              these resources may help.
+            </p>
+
+            <div className="space-y-4">
+              {crisis.map((item, index) => (
+                <div
+                  key={index}
+                  className="bg-red-500/10 border border-red-300/20 rounded-2xl p-5"
+                >
+                  <h3 className="font-semibold text-xl mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-slate-200">{item.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-slate-950 text-slate-400 px-6 py-10">
+        <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-4 items-center">
+          <div>
+            <h3 className="text-white text-xl font-semibold">
+              Neuropsychology & Human Factors Blog
+            </h3>
+            <p className="mt-2 text-sm">
+              Educational project focused on cognition, accessibility, and
+              human-centered design.
+            </p>
+          </div>
+
+          <div className="text-sm text-slate-500">
+            © 2026 Educational Website Project
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
